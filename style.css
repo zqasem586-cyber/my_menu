@@ -1,0 +1,123 @@
+/* الألوان والمتغيرات */
+:root {
+    --main-gold: #d4af37;
+    --dark-bg: #121212;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --text-white: #ffffff;
+    --text-gray: #b3b3b3;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-white);
+    font-family: 'Cairo', sans-serif; /* خط عربي أنيق */
+    margin: 0;
+    direction: rtl;
+}
+
+/* الهيدر (رأس الصفحة) */
+.header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    border-bottom: 2px solid var(--main-gold);
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    color: var(--main-gold);
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* حاوية الأصناف */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* تصميم الكرت الاحترافي */
+.menu-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(10px); /* تأثير الزجاج */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 25px;
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--main-gold);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+}
+
+.menu-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 5px; height: 100%;
+    background: var(--main-gold);
+}
+
+.item-title {
+    font-size: 1.4rem;
+    color: var(--main-gold);
+    margin-bottom: 10px;
+}
+
+.item-desc {
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+.item-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.item-price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    background: var(--main-gold);
+    color: black;
+    padding: 5px 15px;
+    border-radius: 50px;
+}
+
+/* معلومات التواصل */
+.contact-bar {
+    background: #1a1a1a;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-order {
+    text-decoration: none;
+    color: black;
+    background: var(--main-gold);
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-order:hover {
+    background: white;
+    transform: scale(1.05);
+}

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منيو الحلويات الفاخرة</title>
+    <style>
+        :root {
+            --primary-color: #d4a373; /* لون كراميل */
+            --dark-color: #1a1a1a;
+            --bg-color: #72692d;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+            color: var(--dark-color);
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .item-info {
+            padding: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px dashed var(--primary-color);
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+        }
+
+        .item-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--dark-color);
+        }
+
+        .item-price {
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .item-desc {
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .contact-section {
+            background: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            margin-top: 50px;
+            border-radius: 20px;
+        }
+
+        .btn-contact {
+            display: inline-block;
+            padding: 10px 25px;
+            background: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🧁 منيو الحلويات الفاخرة</h1>
+        <p>تذوق السعادة في كل قطعة</p>
+    </header>
+
+    <div class="menu-container">
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-header">
+                    <span class="item-name">حلا دوار الشمس</span>
+                    <span class="item-price">1.00 JD</span>
+                </div>
+                <p class="item-desc">طبقات من البسكويت المقرمش والكراميل، مزينة بلمسة فنية تشبه زهرة الشمس.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-header">
+                    <span class="item-name">السينابون</span>
+                    <span class="item-price">1.00 JD</span>
+                </div>
+                <p class="item-desc">عجينة هشة مغطاة بأجود أنواع القرفة وصوص الجبن السري الخاص بنا.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-header">
+                    <span class="item-name">حلا التركية واللوتس</span>
+                    <span class="item-price">1.00 JD</span>
+                </div>
+                <p class="item-desc">مزيج رائع يجمع بين نكهة القهوة التركية الفاخرة وبسكويت اللوتس البلجيكي.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-header">
+                    <span class="item-name">ترفل الشوكولاتة والفراولة</span>
+                    <span class="item-price">1.00 JD</span>
+                </div>
+                <p class="item-desc">كرات غنية بالشوكولاتة الداكنة محشوة بقطع الفراولة الطازجة.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-header">
+                    <span class="item-name">ليالي لبنان</span>
+                    <span class="item-price">1.00 JD</span>
+                </div>
+                <p class="item-desc">الحلا التقليدي بلمساتنا الخاصة، مزين بالفستق الحلبي وقطرات الزهر.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-section">
+        <h2>للتواصل والطلب</h2>
+        <p>📍[الموقع: [الزرقاء - جبل طارق</p>
+        <p>📞 رقم الهاتف: 0781654126</p>
+        <a href="tel:0781654126" class="btn-contact">اتصل بنا الآن</a>
+        <a href="https://wa.me/9620781654126" class="btn-contact" style="background: #25d366;">واتساب</a>
+    </div>
+
+</body>
+</html>
+
